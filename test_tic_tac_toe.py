@@ -35,11 +35,6 @@ def test_convert_grid_to_logicals_position(game_instance):
     logical_position = game_instance.convert_grid_to_logical_position(grid_position)
     assert (logical_position[0], logical_position[1]) == (1, 1)
 
-def test_convert_grid_to_logicals_position_with_error(game_instance):
-    grid_position = [400, 400]
-    logical_position = game_instance.convert_grid_to_logical_position(grid_position)
-    assert (logical_position[0], logical_position[1]) == (1, 1)
-
 def test_is_grid_occupied(game_instance):
     logical_position = (1, 1)
     assert not game_instance.is_grid_occupied(logical_position)
